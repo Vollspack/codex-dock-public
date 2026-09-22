@@ -1,0 +1,20 @@
+**/build/
+**/.gradle/
+**/local.properties
+artifacts/*
+!artifacts/.gitkeep
+*.log
+.env
+.idea/
+
+# Kotlin compiler sessions
+android/.kotlin/
+
+# Local credentials and signing material
+.env.*
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.dpapi
+*.key
